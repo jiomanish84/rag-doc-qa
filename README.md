@@ -6,7 +6,7 @@ This is the foundation: MERN boilerplate with Firebase Authentication (JWT-based
 
 ## 1. Prerequisites
 - Node.js (v18+)
-- Python (3.10+)
+- Python (3.11.9)
 - MongoDB Atlas account (free M0 cluster)
 - Firebase project (free Spark plan)
 
